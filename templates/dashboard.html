@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Password Audit Dashboard</h2>
+<form method="POST">
+Enter Password Sample: <input type="password" name="password_sample" required>
+<input type="submit" value="Run Audit">
+</form>
+
+{% if result %}
+<h3>Result:</h3>
+<p>Risk Level: {{ result.level }}</p>
+<p>Score: {{ result.score }}/100</p>
+{% endif %}
+{% endblock %}
