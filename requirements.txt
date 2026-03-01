@@ -1,4 +1,9 @@
-flask
-flask_sqlalchemy
-flask_login
-werkzeug
+Flask
+Flask-Login
+Flask-WTF
+WTForms
+email-validator
+Flask-SQLAlchemy
+stripe
+python-dotenv
+gunicorn
